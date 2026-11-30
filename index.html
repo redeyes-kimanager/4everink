@@ -170,6 +170,9 @@ section{position:relative}
 .count b{color:var(--text)}
 
 /* studio */
+.guests__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(10px,1.4vw,18px);margin-top:clamp(28px,4vw,48px)}
+.guests__grid figure{margin:0;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--ink-3)}
+.guests__grid img{width:100%;height:100%;object-fit:cover}
 .studio__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,28px);align-items:start}
 .studio__copy{grid-column:1/6;position:sticky;top:110px}
 .studio__big{grid-column:6/13;border-radius:22px;overflow:hidden;aspect-ratio:4/3}
@@ -357,21 +360,27 @@ section{position:relative}
   <section id="work" class="gallery">
     <div class="gallery__head">
       <h2 class="h2" data-split><span data-en="Fresh from" data-vi="Vừa ra lò">Fresh from</span> <span class="red" data-en="the chair" data-vi="tại tiệm">the chair</span></h2>
-      <p class="count"><b class="js-count">01</b> / 12</p>
+      <p class="count"><b class="js-count">01</b> / 18</p>
     </div>
     <div class="gallery__rail">
-      <figure class="shot" data-cursor><img src="img/koi.webp" alt="Full back koi and lotus in colour" loading="lazy"><figcaption data-en="Koi back piece" data-vi="Cá chép kín lưng">Koi back piece</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/stool.webp" alt="Red Vietnamese plastic stool tattoo" loading="lazy"><figcaption data-en="Hanoi stool" data-vi="Ghế nhựa Hà Nội">Hanoi stool</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/sleeve.webp" alt="Black and grey Japanese leg sleeve" loading="lazy"><figcaption data-en="Leg sleeve" data-vi="Kín bắp chân">Leg sleeve</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/lotus.webp" alt="Fine-line lotus along the spine" loading="lazy"><figcaption data-en="Fine-line lotus" data-vi="Sen nét mảnh">Fine-line lotus</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/dragon.webp" alt="Dragon back tattoo" loading="lazy"><figcaption data-en="Dragon" data-vi="Rồng">Dragon</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/stamp.webp" alt="Red Vietnam stamp tattoo" loading="lazy"><figcaption data-en="Vietnam stamp" data-vi="Tem Việt Nam">Vietnam stamp</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/lantern.webp" alt="Fine-line lantern on the ankle" loading="lazy"><figcaption data-en="Hội An lantern" data-vi="Đèn lồng">Hội An lantern</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/flame.webp" alt="Colour flame tattoo on forearm" loading="lazy"><figcaption data-en="Colour work" data-vi="Xăm màu">Colour work</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/sleeve2.webp" alt="Dark leg sleeve" loading="lazy"><figcaption data-en="Blackwork" data-vi="Xăm đen">Blackwork</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/hat.webp" alt="Conical hat tattoo" loading="lazy"><figcaption data-en="Nón lá" data-vi="Nón lá">Nón lá</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/neck.webp" alt="Winged cross on the neck" loading="lazy"><figcaption data-en="Neck piece" data-vi="Gáy">Neck piece</figcaption></figure>
-      <figure class="shot" data-cursor><img src="img/ear2.webp" alt="Ear piercing" loading="lazy"><figcaption data-en="Ear piercing" data-vi="Xỏ khuyên tai">Ear piercing</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2572.webp" alt="Phở bowl tattoo with Việt Nam 2024" loading="lazy" width="900" height="1200"><figcaption data-en="Phở souvenir" data-vi="Tô phở kỷ niệm">Phở souvenir</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2495.webp" alt="Black and grey ram back piece" loading="lazy" width="900" height="1200"><figcaption data-en="Ram back piece" data-vi="Dê kín lưng">Ram back piece</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2413.webp" alt="Fine-line lotus ornament along the spine" loading="lazy" width="900" height="1200"><figcaption data-en="Fine-line spine" data-vi="Sen nét mảnh sống lưng">Fine-line spine</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2518.webp" alt="Colour geisha and fox sleeve" loading="lazy" width="900" height="1200"><figcaption data-en="Geisha sleeve" data-vi="Kín tay geisha">Geisha sleeve</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2444.webp" alt="Red Vietnam stamp with conical hat" loading="lazy" width="900" height="1200"><figcaption data-en="Vietnam stamp" data-vi="Tem Việt Nam">Vietnam stamp</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2492.webp" alt="Red oni mask in colour" loading="lazy" width="900" height="1200"><figcaption data-en="Oni mask" data-vi="Mặt quỷ Oni">Oni mask</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2421.webp" alt="Blue dragon along the spine" loading="lazy" width="900" height="1200"><figcaption data-en="Spine dragon" data-vi="Rồng sống lưng">Spine dragon</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2541.webp" alt="Colour koi half sleeve" loading="lazy" width="900" height="1200"><figcaption data-en="Koi sleeve" data-vi="Cá chép kín tay">Koi sleeve</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2408.webp" alt="Fine-line monkey portrait" loading="lazy" width="900" height="1200"><figcaption data-en="Fine-line monkey" data-vi="Khỉ nét mảnh">Fine-line monkey</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2493.webp" alt="Realistic black and grey Jesus" loading="lazy" width="900" height="1200"><figcaption data-en="Realism" data-vi="Xăm tả thực">Realism</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2530.webp" alt="Girl on a Vespa tattoo" loading="lazy" width="900" height="1200"><figcaption data-en="Vespa girl" data-vi="Cô gái Vespa">Vespa girl</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2629.webp" alt="Colour koi full back" loading="lazy" width="900" height="1200"><figcaption data-en="Koi back piece" data-vi="Cá chép kín lưng">Koi back piece</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2414.webp" alt="Fine-line phoenix and flowers on the back" loading="lazy" width="900" height="1200"><figcaption data-en="Fine-line phoenix" data-vi="Phượng nét mảnh">Fine-line phoenix</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2538.webp" alt="Colour tiger and flowers half sleeve" loading="lazy" width="900" height="1200"><figcaption data-en="Tiger sleeve" data-vi="Hổ kín tay">Tiger sleeve</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2412.webp" alt="Frog in a conical hat on the calf" loading="lazy" width="900" height="1200"><figcaption data-en="Nón lá frog" data-vi="Ếch đội nón lá">Nón lá frog</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2603.webp" alt="Traditional full colour back piece" loading="lazy" width="900" height="1200"><figcaption data-en="Full back" data-vi="Kín lưng màu">Full back</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2513.webp" alt="Fine-line dragonfly with watercolour" loading="lazy" width="900" height="1200"><figcaption data-en="Dragonfly" data-vi="Chuồn chuồn">Dragonfly</figcaption></figure>
+      <figure class="shot" data-cursor><img src="img/w2491.webp" alt="Black and grey wolf sleeve" loading="lazy" width="900" height="1200"><figcaption data-en="Wolf" data-vi="Sói">Wolf</figcaption></figure>
     </div>
   </section>
 
@@ -392,6 +401,18 @@ section{position:relative}
       <figure class="studio__big" data-clip><img src="img/studio.webp" alt="The 4ever Ink studio full of clients under the glowing sign" loading="lazy"></figure>
       <figure class="studio__small" data-clip><img src="img/artists.webp" alt="Four artists tattooing at the same time" loading="lazy"></figure>
       <figure class="studio__tall" data-clip><img src="img/oni2.webp" alt="Red oni mural in the waiting lounge" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="guests wrap">
+    <h2 class="h2" data-split><span data-en="Guests from" data-vi="Khách từ">Guests from</span> <span class="red" data-en="everywhere" data-vi="khắp nơi">everywhere</span></h2>
+    <div class="guests__grid" data-reveal>
+      <figure><img src="img/g2470.webp" alt="Chinh with a smiling client in front of the Tattoo sign" loading="lazy" width="800" height="800"></figure>
+      <figure><img src="img/g2428.webp" alt="Selfie with a happy client under the oni mural" loading="lazy" width="800" height="800"></figure>
+      <figure><img src="img/g2442.webp" alt="A group of travellers in the lounge after their session" loading="lazy" width="800" height="800"></figure>
+      <figure><img src="img/g2523.webp" alt="Thumbs up from a client with Chinh" loading="lazy" width="800" height="800"></figure>
+      <figure><img src="img/g2409.webp" alt="Chinh with a client in front of the oni mural" loading="lazy" width="800" height="800"></figure>
+      <figure><img src="img/g2579.webp" alt="Client and Chinh flashing a peace sign" loading="lazy" width="800" height="800"></figure>
     </div>
   </section>
 
