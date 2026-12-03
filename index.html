@@ -24,7 +24,7 @@
   "@context": "https://schema.org",
   "@type": "TattooParlor",
   "name": "4ever Ink – Tattoo & Piercing – Ha Noi",
-  "image": "https://4everink.com/img/exterior.webp",
+  "image": "https://4everink.com/img/exterior2.webp",
   "url": "https://4everink.com/",
   "telephone": "+84588056666",
   "address": {"@type": "PostalAddress","streetAddress": "19 Mã Mây","addressLocality": "Hoàn Kiếm, Hà Nội","postalCode": "11024","addressCountry": "VN"},
@@ -157,6 +157,7 @@ section{position:relative}
 
 /* gallery */
 .gallery{background:var(--ink-2);overflow:hidden}
+.gallery__meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.album-link{font-size:15px}
 .gallery__head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;padding:clamp(80px,12vh,140px) var(--gutter) 40px}
 .gallery__rail{display:flex;gap:clamp(14px,1.6vw,24px);padding:0 var(--gutter) clamp(80px,12vh,140px);width:max-content}
 .shot{position:relative;flex:none;width:clamp(240px,26vw,420px);aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:var(--ink-3);margin:0}
@@ -289,6 +290,7 @@ section{position:relative}
     <a href="#studio" data-en="Studio" data-vi="Tiệm">Studio</a>
     <a href="#reviews" data-en="Reviews" data-vi="Đánh giá">Reviews</a>
     <a href="#visit" data-en="Find us" data-vi="Đường đến">Find us</a>
+    <a href="album.html" data-en="Album" data-vi="Album">Album</a>
   </nav>
   <div class="nav__right">
     <div class="lang" role="group" aria-label="Language">
@@ -361,7 +363,7 @@ section{position:relative}
   <section id="work" class="gallery">
     <div class="gallery__head">
       <h2 class="h2" data-split><span data-en="Fresh from" data-vi="Vừa ra lò">Fresh from</span> <span class="red" data-en="the chair" data-vi="tại tiệm">the chair</span></h2>
-      <p class="count"><b class="js-count">01</b> / 18</p>
+      <div class="gallery__meta"><p class="count"><b class="js-count">01</b> / 18</p><a class="btn btn--ghost album-link" href="album.html" data-track="album_gallery" data-en="See all 188 photos →" data-vi="Xem album 188 ảnh →">See all 188 photos →</a></div>
     </div>
     <div class="gallery__rail">
       <figure class="shot" data-cursor><img src="img/w2572.webp" alt="Phở bowl tattoo with Việt Nam 2024" loading="lazy" width="900" height="1200"><figcaption data-en="Phở souvenir" data-vi="Tô phở kỷ niệm">Phở souvenir</figcaption></figure>
